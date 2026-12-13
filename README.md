@@ -24,7 +24,7 @@ python analyze.py
 | SSH-02 패스워드 스프레이 | 동일 IP 10분 내 서로 다른 계정 5개 이상 | T1110.003 | High |
 | SSH-03 실패 후 성공 | 실패 5회 이상 후 같은 IP에서 로그인 성공 | T1078 | Critical |
 | WEB-01 스캔 | 동일 IP 2분 내 403/404 15회 이상 또는 민감 경로 5종 이상 | T1595.003 | Medium |
-| WEB-02 공격 페이로드 | SQLi, Path Traversal, XSS, JNDI 문자열 | T1190 | High/Medium |
+| WEB-02 공격 페이로드 | SQLi, Path Traversal, XSS 문자열 (CVE로 분류된 요청 제외) | T1190 | High/Medium |
 | WEB-03 로그인 대입 | 동일 IP 5분 내 POST /login 401 10회 이상 | T1110.001 | High |
 | WEB-04 대입 후 성공 | WEB-03 IP의 로그인 성공 및 이후 접근 경로 | T1078 | Critical |
 | WEB-05 공개 CVE 공격 | 아래 CVE 8종의 요청 패턴 | T1190 | 2xx/3xx 응답 시 High, 아니면 Low |
