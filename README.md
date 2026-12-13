@@ -44,6 +44,7 @@ flowchart LR
 | **2,668건**<br>auth 152 / web 2,516 | **73개** | **9개** | **17건** |
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#b60205", "pie2": "#d93f0b", "pie3": "#fbca04", "pie4": "#8c959f", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "0px", "pieSectionTextColor": "#ffffff", "pieTitleTextSize": "18px"}}}%%
 pie showData
     title 심각도별 탐지 건수
     "Critical" : 2
